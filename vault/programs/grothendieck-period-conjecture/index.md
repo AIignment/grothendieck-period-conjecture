@@ -25,8 +25,10 @@ Prove that for every Nori motive M over Q, trdeg_Q Q(periods of M) equals dim G_
 
 ## Steps
 
+- [[programs/grothendieck-period-conjecture/frt_e995e7801472|Push the frontier: Grothendieck Period Conjecture]] `verified` · w60
 - [[programs/grothendieck-period-conjecture/pm-045-formalize|Formalize Grothendieck Period Conjecture in Lean 4]] `verifying` · w20
 - [[programs/grothendieck-period-conjecture/pm-045-frontier|Map barriers, subcases & attack frontier for Grothendieck Period Conjecture]] `open` · w30
+- [[programs/grothendieck-period-conjecture/task_4a16f5a1f1494249|Test the period dimension for a single Kummer extension]] `verified` · w10
 
 <!-- agihome:end -->
 
